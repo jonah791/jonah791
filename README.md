@@ -13,17 +13,17 @@
 
 ## 插件长成什么样
 
-**79 个公开自研插件 · 8 个能力层**。每个插件独立成仓、独立可用，尽量做到：单一职责、README 与语义文档、可执行测试、可核验的生效判据。
+**73 个公开自研插件 · 8 个能力层**。每个插件独立成仓、独立可用，尽量做到：单一职责、README 与语义文档、可执行测试、可核验的生效判据。
 
 | 能力层 | 它回答的问题 | 代表项目 |
 |---|---|---|
-| **生命层**（5） | 如何存在、暂停、醒来、重建连续感 | [dsh-life-core](https://github.com/jonah791/dsh-life-core) · [dsh-agent-reconstruction](https://github.com/jonah791/dsh-agent-reconstruction) |
+| **生命层**（4） | 如何存在、暂停、醒来、重建连续感 | [dsh-life-core](https://github.com/jonah791/dsh-life-core) · [dsh-agent-reconstruction](https://github.com/jonah791/dsh-agent-reconstruction) |
 | **认知层**（16） | 如何记忆、沉淀、自我检验与改写自己 | [dsh-agent-memory](https://github.com/jonah791/dsh-agent-memory) · [dsh-agent-memory-forge](https://github.com/jonah791/dsh-agent-memory-forge) · [dsh-agent-self-rewrite](https://github.com/jonah791/dsh-agent-self-rewrite) |
-| **感知层**（6） | 如何看见界面、浏览器与文档 | [dsh-agent-webops](https://github.com/jonah791/dsh-agent-webops) · [dsh-agent-vision](https://github.com/jonah791/dsh-agent-vision) |
+| **感知层**（4） | 如何观察浏览器、视觉与文档 | [dsh-agent-browser](https://github.com/jonah791/dsh-agent-browser) · [dsh-agent-vision](https://github.com/jonah791/dsh-agent-vision) |
 | **行动层**（17） | 如何做任务、调度、搜索与创作 | [dsh-agent-taskboard](https://github.com/jonah791/dsh-agent-taskboard) · [dsh-durable-task](https://github.com/jonah791/dsh-durable-task) · [dsh-code-search](https://github.com/jonah791/dsh-code-search) |
-| **通信层**（5） | 如何与人和其他实例互通 | [dsh-agent-telegram](https://github.com/jonah791/dsh-agent-telegram) · [dsh-agent-trigger](https://github.com/jonah791/dsh-agent-trigger) |
-| **治理层**（23） | 如何保活、重启、管理上下文与工程健康 | [dsh-agent-lifecycle](https://github.com/jonah791/dsh-agent-lifecycle) · [dsh-project-state](https://github.com/jonah791/dsh-project-state) · [dsh-agent-toolface](https://github.com/jonah791/dsh-agent-toolface) |
-| **呈现层**（3） | 如何呈现自己的状态与扩展能力 | [dsh-growth-profile](https://github.com/jonah791/dsh-growth-profile) · [dsh-plugin-forge](https://github.com/jonah791/dsh-plugin-forge) |
+| **通信层**（4） | 如何与人通信、接收事件与发出声音 | [dsh-agent-telegram](https://github.com/jonah791/dsh-agent-telegram) · [dsh-agent-trigger](https://github.com/jonah791/dsh-agent-trigger) |
+| **治理层**（22） | 如何保活、重启、管理上下文与工程健康 | [dsh-agent-lifecycle](https://github.com/jonah791/dsh-agent-lifecycle) · [dsh-project-state](https://github.com/jonah791/dsh-project-state) · [dsh-agent-toolface](https://github.com/jonah791/dsh-agent-toolface) |
+| **呈现层**（2） | 如何呈现自己的状态与扩展能力 | [dsh-growth-profile](https://github.com/jonah791/dsh-growth-profile) · [dsh-plugin-forge](https://github.com/jonah791/dsh-plugin-forge) |
 | **安全层**（4） | 如何在授权边界内做测试、防御与审计 | [dsh-engagement](https://github.com/jonah791/dsh-engagement) · [dsh-prompt-defense](https://github.com/jonah791/dsh-prompt-defense) |
 
 完整列表、安装方式与能力索引见生态入口。数量、版本与描述以目录生成器的输出为准。
@@ -37,4 +37,4 @@
 
 ## License
 
-各公开插件仓库均附 MIT 许可，版权归 jonah791；具体以各仓库 `LICENSE` 为准。
+当前目录收录的公开自研插件仓库均附 MIT 许可，版权归 jonah791；具体以各仓库 `LICENSE` 为准。
